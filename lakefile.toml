@@ -1,0 +1,12 @@
+name = "rm_bsd"
+defaultTargets = ["RMBSD"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "RMBSD"
+roots = ["RM_Logic", "RM_BSD", "RM_BSD_Audit"]
+leanOptions = { autoImplicit = false }
