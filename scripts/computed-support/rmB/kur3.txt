@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+12279 p 5 skipped (anomalous or Tamagawa)
+{'N': 12279, 'a': '[0, -1, 1, -10, 12]', 'r': 3, 'p': 7, 'ls': (43, 127, 379), 'delta': 4, 'tried': 1, 'sec': 100}
+'a': '[0, -1, 1, -10, 12]', 'r': 3, 'p': 7, 'ls': (43, 127, 379), 'delta': 4, 'tried': 1, 'sec': 109}

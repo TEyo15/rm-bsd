@@ -1,0 +1,2 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+p 5 ls [71, 401, 631] delta mod p = 2 time 258s

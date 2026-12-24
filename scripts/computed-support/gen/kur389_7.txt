@@ -1,0 +1,13 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+p 7 Kurihara primes [113, 281, 673, 1429, 2423, 3389, 4621, 4943]
+delta 113 0
+delta 281 0
+delta 673 0
+delta 1429 0
+delta 2423 0
+delta 3389 0
+delta 4621 0
+delta 4943 0
+delta 113 281 0
+delta 113 673 5
+NONZERO at 113 673

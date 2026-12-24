@@ -1,0 +1,8 @@
+N 234446 W_N eigenvalue -1 rank 4
+p 5 symbols at levels 3125 625 rational with denominator 1 max dev 3.271653985174916e-14  (6s)
+   ap -4 valuations of T^0..T^5: ["inf", 4, 4, 4, 0, 0] 
+   L*/(eps Reg) log(1+p)^r = 1 + 4*5 + 4*5^2 + 4*5^3 + 2*5^4 + 2*5^5 + O(5^6)
+N 234446 W_N eigenvalue -1 rank 4
+p 7 symbols at levels 2401 343 rational with denominator 1 max dev 2.6890306727465064e-14  (5s)
+   ap -5 valuations of T^0..T^5: ["inf", 3, 3, 3, 1, 1] 
+   L*/(eps Reg) log(1+p)^r = 3 + 6*7 + 3*7^2 + 6*7^3 + 6*7^4 + O(7^7)
