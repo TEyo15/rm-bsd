@@ -57,11 +57,11 @@ Each script states its arguments in its first lines. The `.txt` and `.pkl` files
 
 ## Paper
 
-T. Eyo, *The Birch–Swinnerton-Dyer Formula from the Places Principle of Relational Mathematics*, preprint, Zenodo, 2026, doi:10.5281/zenodo.TBD-BSD.
+T. Eyo, *The Birch–Swinnerton-Dyer Formula from the Places Principle of Relational Mathematics*, preprint, Zenodo, 2026, doi:10.5281/zenodo.25586222.
 
 ## How to cite
 
-T. Eyo, *rm-bsd: Lean 4 formalization for the Birch–Swinnerton-Dyer conjecture in Relational Mathematics*, 2026, doi:10.5281/zenodo.TBD-CODE-BSD.
+T. Eyo, *rm-bsd: Lean 4 formalization for the Birch–Swinnerton-Dyer conjecture in Relational Mathematics*, 2026, doi:10.5281/zenodo.25585717.
 
 ## Licence
 
