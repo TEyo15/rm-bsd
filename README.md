@@ -1,6 +1,6 @@
 # rm-bsd
 
-Lean 4 formalization and computation scripts for the paper *The Birch–Swinnerton-Dyer Formula from the Places Principle of Relational Mathematics*.
+Lean 4 formalization and computation scripts for the paper *The Birch–Swinnerton-Dyer Formula from the Axioms of Relational Mathematics*.
 
 ## What the check establishes, and what it does not
 
