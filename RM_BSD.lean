@@ -24,10 +24,11 @@ What enters as named hypotheses (Mathlib does not define these objects or prove 
   (Mordell–Weil torsion finite, Néron–Tate positivity, positivity of `ω₁` and of the local factors),
   `FinitePlaceTheorems` (Serre, Kato, Mazur's control theorem, the Kummer map, Kim's structure
   theorem).
-* The RM ruling of 22 December 2026, `PlacesClose`: places close together, read for the whole
-  law (membership and leading term, one constant `κ = 2ʳ · bracket · #Ш`, `∞` included).
+* Theorem 2.2 of the paper (places close together), `PlacesClose`, for the whole law (membership
+  and leading term, one constant `κ = 2ʳ · bracket · #Ш`, `∞` included). The paper proves it from
+  Axioms 3, 6 and 7 in Section 4.1; here it enters as a hypothesis.
 
-Logic (ruling A50): excluded middle and definite description for `ℕ` enter as the named
+Logic (paper, Section 2): excluded middle and definite description for `ℕ` enter as the named
 hypotheses `RMLogic.ExcludedMiddle` and `RMLogic.NatDescription` of `RM_Logic.lean`; no declaration
 of this file uses `Classical` directly (checked in `RM_BSD_Audit.lean`).
 
@@ -180,7 +181,7 @@ structure FinitePlaceTheorems (F : FinitePlaces) : Prop where
   mw_in_sel : ∀ p ∈ F.primes, rank E ≤ F.corankSel p
   kim : ∀ p ∈ F.primes, F.tameOrd p ≠ ⊤ → F.tameOrd p = F.corankSel p
 
-/-! ## 5. The law and the RM ruling -/
+/-! ## 5. The law and places close together -/
 
 variable (E) in
 /-- The law at the finite places, membership part: at every prime of the set, the order is at
@@ -196,7 +197,7 @@ def LawAtInfinity (D : Invariants E) : Prop :=
     ∃ c : ℝ, iteratedDeriv (rank E) D.L 1 / ((rank E).factorial : ℂ) = c ∧
       ENNReal.ofReal c = kappa D * ENNReal.ofReal (D.omega1 * D.regS)
 
-/-- **RM ruling, 22 December 2026 ("places close together"), read for the whole law.** A globally
+/-- **Theorem 2.2 of the paper (places close together), for the whole law.** A globally
 closed relation has one law, with one constant, at every place, `∞` included. In the form used in
 BSD notes §18.11–18.12: the law that holds at the finite places holds at `∞`, in both parts, with
 the constant `κ = 2ʳ · bracket · #Ш`. -/
@@ -227,7 +228,7 @@ theorem membership_finite (hF : FinitePlaceTheorems E F) : MembershipFinite E F 
       rw [hk (ENat.natCast_ne_top n)]
       exact hsel
 
-/-- The law holds at `∞` (the ruling applied to Lemma 18.11c). -/
+/-- The law holds at `∞` (Theorem 2.2 applied to Lemma 18.11c). -/
 theorem law_at_infinity (hF : FinitePlaceTheorems E F) (hR : PlacesClose D F) :
     LawAtInfinity D :=
   hR.transport (membership_finite hF)
@@ -301,7 +302,7 @@ theorem order_eq_rank (hM : Modularity D) (hA : Archimedean D) (hF : FinitePlace
     (leading_ne_zero hA hF hR)
 
 /-- The order of vanishing at `s = 1` as a natural number: the least `k` with
-`L⁽ᵏ⁾(E, 1) ≠ 0`, named by definite description (ruling A50), not selected. -/
+`L⁽ᵏ⁾(E, 1) ≠ 0`, named by definite description (paper, Section 2), not selected. -/
 def ordAtOne [RMLogic.ExcludedMiddle] [RMLogic.NatDescription] (D : Invariants E)
     (h : ∃ k, iteratedDeriv k D.L 1 ≠ 0) : ℕ :=
   RMLogic.least (fun k => iteratedDeriv k D.L 1 ≠ 0) h
@@ -345,7 +346,7 @@ theorem exact_formula (hA : Archimedean D) (hF : FinitePlaceTheorems E F) (hR : 
   ring
 
 /-- **Theorem 18.6d (BSD in RM).** For an elliptic curve `E` over `ℚ`, under the cited theorems
-and the RM ruling that places close together: `Ш(E)` is finite, `ord_{s=1} L(E, s) = rank E(ℚ)`,
+and Theorem 2.2 of the paper (places close together): `Ш(E)` is finite, `ord_{s=1} L(E, s) = rank E(ℚ)`,
 and the exact formula holds. -/
 theorem bsd [E.IsElliptic] [RMLogic.ExcludedMiddle] [RMLogic.NatDescription]
     (hM : Modularity D) (hA : Archimedean D) (hF : FinitePlaceTheorems E F)

@@ -10,7 +10,7 @@ Lean checks that the BSD statement follows from named hypotheses. For an ellipti
 
 | File | Contents |
 |---|---|
-| `RM_Logic.lean` | Excluded middle and natural-number description as named principles. Lean core only. |
+| `RM_Logic.lean` | Excluded middle and natural-number description as named hypotheses. Lean core only. |
 | `RM_BSD.lean` | The chain: k-leg spaces, the law at the real place, membership at the finite places, finiteness of Sha, rank equals order, the exact formula. Main theorems `RMBSD.bsd` and `RMBSD.bsd_rank_LSeries`. |
 | `RM_BSD_Audit.lean` | `#print axioms` for the main theorems and a scan of all `RMBSD.*` and `RMLogic.*` declarations for direct uses of `Classical`. |
 | `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` | Build setup: Lean 4.34.1, Mathlib v4.34.1. |
@@ -57,7 +57,7 @@ Each script states its arguments in its first lines. The `.txt` and `.pkl` files
 
 ## Paper
 
-T. Eyo, *The Birch–Swinnerton-Dyer Formula from the Places Principle of Relational Mathematics*, preprint, Zenodo, 2026, doi:10.5281/zenodo.25586222.
+T. Eyo, *The Birch–Swinnerton-Dyer Formula from the Axioms of Relational Mathematics*, preprint, Zenodo, 2026, doi:10.5281/zenodo.25586222.
 
 ## How to cite
 

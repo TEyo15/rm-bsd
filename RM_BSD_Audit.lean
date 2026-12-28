@@ -6,7 +6,7 @@ open Lean Meta Elab Command
 
 1. `#print axioms` for the main theorems.
 2. A direct scan: every declaration of the namespaces `RMBSD` and `RMLogic` is checked for a
-   constant of the `Classical` namespace in its own statement or proof term (ruling A50: excluded
+   constant of the `Classical` namespace in its own statement or proof term (paper, Section 2: excluded
    middle and description enter only as the named hypotheses of `RM_Logic.lean`). Uses of
    `Classical.choice` inside Mathlib (real numbers, `ENNReal`, cardinalities, analytic functions)
    are Mathlib's and are reported by `#print axioms`, not by this scan.

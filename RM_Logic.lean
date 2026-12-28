@@ -1,5 +1,5 @@
 /-
-RM logic (ruling A50): two principles stated separately, so that no
+RM logic (paper, Section 2): excluded middle and natural-number description, stated separately, so that no
 file uses Lean's `Classical.choice` (which bundles excluded middle, definite description
 and arbitrary choice into one axiom).
 
@@ -11,14 +11,14 @@ and arbitrary choice into one axiom).
 Both hold in ZF without the axiom of choice. Neither selects among alternatives, so
 neither conflicts with RM's Determined Choice (Axiom 7). They enter as hypotheses
 (instance arguments), not as axioms: `#print axioms` shows no `Classical.choice`, and each
-theorem's statement shows which principle it assumes.
+theorem's statement shows which of the two it assumes.
 
 Written 17 Dec 2026 (Strassen route); reused unchanged for the BSD chain, 22 Dec 2026. Lean core only.
 -/
 
 namespace RMLogic
 
-/-- Excluded middle as a named principle. -/
+/-- Excluded middle as a named hypothesis. -/
 class ExcludedMiddle : Prop where
   em : ∀ p : Prop, p ∨ ¬ p
 
